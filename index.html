@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8">
+    <title>JavaScript Logic</title>
+    <link rel="stylesheet" href="style.css">
+  </head>
+  <body>
+    <div class="container">
+      <h1>JavaScript Logic</h1>
+
+      <div class="card">
+        <h2>My Skills List</h2>
+        <ul id="skills-list"></ul>
+      </div>
+
+      <div class="card">
+        <h2>Progress Checker</h2>
+        <p>Days completed: <span id="days">7</span></p>
+        <p id="progress-message"></p>
+      </div>
+
+      <div class="card">
+        <h2>Skill Filter</h2>
+        <button onclick="showAll()">All Skills</button>
+        <button onclick="showLearned()">Learned</button>
+        <button onclick="showInProgress()">In Progress</button>
+        <ul id="filtered-list"></ul>
+      </div>
+
+    </div>
+    <script src="script.js"></script>
+  </body>
+</html>
